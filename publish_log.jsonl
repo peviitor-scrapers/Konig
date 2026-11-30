@@ -2392,3 +2392,4 @@
 {"cif": "39514490", "company": "HOME FURNITURE S.R.L.", "action": "company", "website": ["https://homefurniture.ro"], "location": ["Municipiul Turda"], "at": "2026-11-30T13:11:26+00:00"}
 {"cif": "39514490", "company": "HOME FURNITURE S.R.L.", "action": "upload", "jobs": 1, "urls": ["https://mediere.anofm.ro/app/module/mediere/job/3454599"], "at": "2026-11-30T13:11:27+00:00"}
 {"action": "summary", "firms_seen": 395, "firms_published": 8, "firms_skipped": 7, "jobs_sent": 14, "companies_created": 5, "companies_existing": 0, "preview": false, "at": "2026-11-30T13:11:37+00:00"}
+{"ts": "2026-11-30T13:35:25Z", "action": "delete_junk", "deleted": 145, "failed": 0}
