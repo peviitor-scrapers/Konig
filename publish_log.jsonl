@@ -2371,3 +2371,24 @@
 {"cif": "47384390", "company": "NORDESTINA S.R.L.", "action": "company", "website": ["https://nordestina.ro"], "location": ["Municipiul București"], "at": "2026-11-30T07:42:45+00:00"}
 {"cif": "47384390", "company": "NORDESTINA S.R.L.", "action": "upload", "jobs": 1, "urls": ["https://mediere.anofm.ro/app/module/mediere/job/3458584"], "at": "2026-11-30T07:42:46+00:00"}
 {"action": "summary", "firms_seen": 343, "firms_published": 99, "firms_skipped": 7, "jobs_sent": 299, "companies_created": 45, "companies_existing": 0, "preview": false, "at": "2026-11-30T07:42:49+00:00"}
+{"cif": "05415866", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-11-30T13:09:34+00:00"}
+{"cif": "11588780", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-11-30T13:09:52+00:00"}
+{"cif": "13390452", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-11-30T13:09:56+00:00"}
+{"cif": "13588434", "company": "D & G CONTEXPERT SRL", "action": "upload", "jobs": 4, "urls": ["https://www.contexpert.ro/cariere/formular-aplicare-online", "https://www.contexpert.ro/cariere/posturi-disponibile", "https://www.contexpert.ro/cariere/posturile-disponibile", "https://www.contexpert.ro/cariere/formular-aplicare"], "at": "2026-11-30T13:09:57+00:00"}
+{"cif": "13656016", "company": "COMPA IT SRL", "action": "upload", "jobs": 2, "urls": ["https://compa.ro/angajare/training", "https://compa.ro/angajare/stagii-de-practica"], "at": "2026-11-30T13:09:59+00:00"}
+{"cif": "13663684", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-11-30T13:10:01+00:00"}
+{"cif": "15997630", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-11-30T13:10:13+00:00"}
+{"cif": "17549799", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-11-30T13:10:20+00:00"}
+{"cif": "17733537", "company": "MECELEC PLASTIC COMPOZIT S.R.L.", "action": "company", "website": ["https://mecelec.ro"], "location": ["Municipiul Cluj-Napoca"], "at": "2026-11-30T13:10:24+00:00"}
+{"cif": "17733537", "company": "MECELEC PLASTIC COMPOZIT S.R.L.", "action": "upload", "jobs": 1, "urls": ["https://mediere.anofm.ro/app/module/mediere/job/3459484"], "at": "2026-11-30T13:10:26+00:00"}
+{"cif": "19205660", "company": "DOMINA IMOBILIARE SRL", "action": "upload", "jobs": 3, "urls": ["https://domina.ro/cariere/partener-imobiliar", "https://domina.ro/cariere/consultant-imobiliar", "https://domina.ro/cariere/assistant-manager"], "at": "2026-11-30T13:10:33+00:00"}
+{"cif": "24415960", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-11-30T13:10:45+00:00"}
+{"cif": "35365760", "company": "RAV TOOLS SRL", "action": "company", "website": ["https://ravtools.ro"], "location": ["Municipiul București"], "at": "2026-11-30T13:11:07+00:00"}
+{"cif": "35365760", "company": "RAV TOOLS SRL", "action": "upload", "jobs": 1, "urls": ["https://mediere.anofm.ro/app/module/mediere/job/3458993"], "at": "2026-11-30T13:11:08+00:00"}
+{"cif": "38225124", "company": "SATURN ACCESORY S.R.L.", "action": "company", "website": ["https://saturn-accesory.ro"], "location": ["Comuna Dobroești"], "at": "2026-11-30T13:11:16+00:00"}
+{"cif": "38225124", "company": "SATURN ACCESORY S.R.L.", "action": "upload", "jobs": 1, "urls": ["https://mediere.anofm.ro/app/module/mediere/job/3454363"], "at": "2026-11-30T13:11:17+00:00"}
+{"cif": "39144290", "company": "PENSIUNEA CASA BUNĂ S.R.L.", "action": "company", "website": ["https://pensiuneacasabuna.ro"], "location": ["Municipiul Alba Iulia"], "at": "2026-11-30T13:11:22+00:00"}
+{"cif": "39144290", "company": "PENSIUNEA CASA BUNĂ S.R.L.", "action": "upload", "jobs": 1, "urls": ["https://mediere.anofm.ro/app/module/mediere/job/3455256"], "at": "2026-11-30T13:11:23+00:00"}
+{"cif": "39514490", "company": "HOME FURNITURE S.R.L.", "action": "company", "website": ["https://homefurniture.ro"], "location": ["Municipiul Turda"], "at": "2026-11-30T13:11:26+00:00"}
+{"cif": "39514490", "company": "HOME FURNITURE S.R.L.", "action": "upload", "jobs": 1, "urls": ["https://mediere.anofm.ro/app/module/mediere/job/3454599"], "at": "2026-11-30T13:11:27+00:00"}
+{"action": "summary", "firms_seen": 395, "firms_published": 8, "firms_skipped": 7, "jobs_sent": 14, "companies_created": 5, "companies_existing": 0, "preview": false, "at": "2026-11-30T13:11:37+00:00"}
