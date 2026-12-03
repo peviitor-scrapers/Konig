@@ -2540,3 +2540,12 @@
 {"cif": "47545195", "company": "CCN INTERNATIONAL S.R.L.", "action": "company", "website": ["https://ccn.ro"], "location": ["Municipiul București"], "at": "2026-12-02T20:05:00+00:00"}
 {"cif": "47545195", "company": "CCN INTERNATIONAL S.R.L.", "action": "upload", "jobs": 6, "urls": ["https://mediere.anofm.ro/app/module/mediere/job/3459928", "https://mediere.anofm.ro/app/module/mediere/job/3459927", "https://mediere.anofm.ro/app/module/mediere/job/3459923", "https://mediere.anofm.ro/app/module/mediere/job/3459921", "https://mediere.anofm.ro/app/module/mediere/job/3459920", "https://mediere.anofm.ro/app/module/mediere/job/3459914"], "at": "2026-12-02T20:05:01+00:00"}
 {"action": "summary", "firms_seen": 526, "firms_published": 2, "firms_skipped": 8, "jobs_sent": 13, "companies_created": 1, "companies_existing": 0, "preview": false, "at": "2026-12-02T20:05:07+00:00"}
+{"cif": "05415866", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-12-03T01:32:08+00:00"}
+{"cif": "11588780", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-12-03T01:32:23+00:00"}
+{"cif": "13390452", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-12-03T01:32:27+00:00"}
+{"cif": "13663684", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-12-03T01:32:28+00:00"}
+{"cif": "15997630", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-12-03T01:32:39+00:00"}
+{"cif": "17549799", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-12-03T01:32:46+00:00"}
+{"cif": "21913994", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-12-03T01:32:58+00:00"}
+{"cif": "24415960", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-12-03T01:33:03+00:00"}
+{"action": "summary", "firms_seen": 527, "firms_published": 0, "firms_skipped": 8, "jobs_sent": 0, "companies_created": 0, "companies_existing": 0, "preview": false, "at": "2026-12-03T01:33:56+00:00"}
