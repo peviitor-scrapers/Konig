@@ -2549,3 +2549,19 @@
 {"cif": "21913994", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-12-03T01:32:58+00:00"}
 {"cif": "24415960", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-12-03T01:33:03+00:00"}
 {"action": "summary", "firms_seen": 527, "firms_published": 0, "firms_skipped": 8, "jobs_sent": 0, "companies_created": 0, "companies_existing": 0, "preview": false, "at": "2026-12-03T01:33:56+00:00"}
+{"cif": "05415866", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-12-03T07:00:48+00:00"}
+{"cif": "11588780", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-12-03T07:01:07+00:00"}
+{"cif": "13390452", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-12-03T07:01:11+00:00"}
+{"cif": "13663684", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-12-03T07:01:12+00:00"}
+{"cif": "15997630", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-12-03T07:01:26+00:00"}
+{"cif": "17549799", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-12-03T07:01:34+00:00"}
+{"cif": "21913994", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-12-03T07:01:47+00:00"}
+{"cif": "24415960", "action": "skip", "reason": "has a scraper in the fleet", "at": "2026-12-03T07:01:53+00:00"}
+{"cif": "31068553", "company": "FDF TRADING S.R.L.", "action": "company", "website": ["https://fdftrading.com"], "location": ["Municipiul București"], "at": "2026-12-03T07:02:13+00:00"}
+{"cif": "31068553", "company": "FDF TRADING S.R.L.", "action": "upload", "jobs": 1, "urls": ["https://mediere.anofm.ro/app/module/mediere/job/3363515"], "at": "2026-12-03T07:02:14+00:00"}
+{"cif": "38215848", "company": "GARMIN SERV SRL", "action": "upload", "jobs": 18, "urls": ["https://apply.workable.com/j/3E7CE862F5", "https://apply.workable.com/j/6489AF3DC8", "https://apply.workable.com/j/BBAE08F56C", "https://apply.workable.com/j/06BAF3AE3A", "https://apply.workable.com/j/93AABAA821", "https://apply.workable.com/j/7A964D1FBB", "https://apply.workable.com/j/B70B20AF1D", "https://apply.workable.com/j/4A071AB098", "https://apply.workable.com/j/E1ED5FCC7D", "https://apply.workable.com/j/A20D5944B6", "https://apply.workable.com/j/307294B606", "https://apply.workable.com/j/21AAAE02D5", "https://apply.workable.com/j/24A4540298", "https://apply.workable.com/j/1252453CFA", "https://apply.workable.com/j/95322C3D8C", "https://apply.workable.com/j/10915F8F3B", "https://apply.workable.com/j/E0FDC3F770", "https://apply.workable.com/j/90643D1887"], "at": "2026-12-03T07:02:37+00:00"}
+{"cif": "41001089", "company": "ADIRA MOB ART S.R.L.", "action": "upload", "jobs": 3, "urls": ["https://adira.ro/ro/jobs/grand-teton-lodge-company-0", "https://adira.ro/ro/jobs/California-work-and-travel", "https://adira.ro/ro/jobs/pelican-brewing-company-0"], "at": "2026-12-03T07:02:47+00:00"}
+{"cif": "42705716", "company": "CREATEUR GROUPE S.R.L.", "action": "upload", "jobs": 2, "urls": ["https://createur.ro/collections/oferte/products/set-100-snur-argintiu-metalic-1", "https://createur.ro/collections/oferte/products/banda-decorativa-craciun-cu-frunze-si-margine-pufoasa"], "at": "2026-12-03T07:02:52+00:00"}
+{"cif": "49913420", "company": "BELLARIA MODE S.R.L.", "action": "company", "website": ["https://bellaria.ro"], "location": ["Municipiul Mangalia"], "at": "2026-12-03T07:03:09+00:00"}
+{"cif": "49913420", "company": "BELLARIA MODE S.R.L.", "action": "upload", "jobs": 3, "urls": ["https://bellaria.ro/job/receptioner", "https://bellaria.ro/job/bucatar", "https://bellaria.ro/job/spalator-vase"], "at": "2026-12-03T07:03:10+00:00"}
+{"action": "summary", "firms_seen": 532, "firms_published": 5, "firms_skipped": 8, "jobs_sent": 27, "companies_created": 2, "companies_existing": 0, "preview": false, "at": "2026-12-03T07:03:12+00:00"}
