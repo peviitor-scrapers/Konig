@@ -1,0 +1,20 @@
+{
+  "careers_urls": [
+    "https://globalworker.ro/agentie-joburi-strainatate",
+    "https://globalworker.ro/job/electrician-suedia",
+    "https://globalworker.ro/job/job-montator-constructii-suedia-cazare-gratuita",
+    "https://globalworker.ro/job/lucrator-depozit-cu-experienta-pe-stivuitor-suedia",
+    "https://globalworker.ro/job/operator-utilaj-incarcator-frontal-suedia",
+    "https://globalworker.ro/job/personal-productie-mobila-suedia",
+    "https://globalworker.ro/job/sudor-tig-cu-engleza-pentru-suedia",
+    "https://globalworker.ro/joburi-suedia"
+  ],
+  "ad_link_regex": "^https://[^/]+/job/[^/?#]+(?:\\?.*)?$",
+  "pagination": null,
+  "render": false,
+  "expected_min": 12,
+  "max_pages": 1,
+  "budget": 19,
+  "learned": "2026-12-01",
+  "source": "learned"
+}

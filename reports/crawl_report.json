@@ -1,0 +1,463 @@
+{
+  "time": {
+    "firms": 28493,
+    "seconds_total": 217903.5,
+    "requests_total": 43697,
+    "renders_total": 0,
+    "slowest_10pct_share": 0.394,
+    "by_method": {
+      "none": {
+        "firms": 27854,
+        "seconds": 199003.0,
+        "requests": 40372,
+        "renders": 0,
+        "jobs": 0
+      },
+      "recipe": {
+        "firms": 121,
+        "seconds": 7939.1,
+        "requests": 1103,
+        "renders": 0,
+        "jobs": 1084
+      },
+      "listing": {
+        "firms": 145,
+        "seconds": 7832.6,
+        "requests": 1624,
+        "renders": 0,
+        "jobs": 750
+      },
+      "anofm": {
+        "firms": 348,
+        "seconds": 2281.1,
+        "requests": 487,
+        "renders": 0,
+        "jobs": 784
+      },
+      "ats": {
+        "firms": 11,
+        "seconds": 594.3,
+        "requests": 54,
+        "renders": 0,
+        "jobs": 141
+      },
+      "jsonld": {
+        "firms": 14,
+        "seconds": 253.5,
+        "requests": 57,
+        "renders": 0,
+        "jobs": 21
+      }
+    },
+    "slowest": [
+      {
+        "cif": "35609155",
+        "company": "EDIL SPA CONSTRUCT SRL",
+        "method": "none",
+        "seconds": 1310.32,
+        "requests": 1,
+        "flags": []
+      },
+      {
+        "cif": "44719963",
+        "company": "ANTOSTAN PREMIUM S.R.L.",
+        "method": "none",
+        "seconds": 1307.48,
+        "requests": 1,
+        "flags": []
+      },
+      {
+        "cif": "45557681",
+        "company": "CARBONOFF INVEST S.R.L.",
+        "method": "none",
+        "seconds": 1305.84,
+        "requests": 1,
+        "flags": []
+      },
+      {
+        "cif": "30372855",
+        "company": "UNITIP GLOBAL SRL",
+        "method": "recipe",
+        "seconds": 832.49,
+        "requests": 9,
+        "flags": []
+      },
+      {
+        "cif": "23630951",
+        "company": "TOPANEL PRODUCTION PANELS SA",
+        "method": "none",
+        "seconds": 798.36,
+        "requests": 2,
+        "flags": []
+      },
+      {
+        "cif": "13633055",
+        "company": "IPSOS SRL",
+        "method": "none",
+        "seconds": 787.15,
+        "requests": 1,
+        "flags": [
+          "truncated"
+        ]
+      },
+      {
+        "cif": "38487303",
+        "company": "GIRLS OWN COSMETICS S.R.L.",
+        "method": "none",
+        "seconds": 707.71,
+        "requests": 1,
+        "flags": []
+      },
+      {
+        "cif": "14114463",
+        "company": "MEDIA IMPACT SRL",
+        "method": "none",
+        "seconds": 703.02,
+        "requests": 1,
+        "flags": []
+      },
+      {
+        "cif": "40142195",
+        "company": "COLORMAR SERIGRAFIE S.R.L.",
+        "method": "none",
+        "seconds": 700.66,
+        "requests": 1,
+        "flags": []
+      },
+      {
+        "cif": "31310974",
+        "company": "LUXCARPET SRL",
+        "method": "none",
+        "seconds": 313.87,
+        "requests": 1,
+        "flags": []
+      },
+      {
+        "cif": "48926490",
+        "company": "GENFAX S.R.L.",
+        "method": "none",
+        "seconds": 311.64,
+        "requests": 1,
+        "flags": []
+      },
+      {
+        "cif": "37466655",
+        "company": "HOSTAMAT SRL",
+        "method": "none",
+        "seconds": 300,
+        "requests": 0,
+        "flags": [
+          "hard_timeout"
+        ]
+      },
+      {
+        "cif": "45386913",
+        "company": "PROPHET MANAGEMENT&CONSULTING S.R.L.",
+        "method": "none",
+        "seconds": 300,
+        "requests": 0,
+        "flags": [
+          "hard_timeout"
+        ]
+      },
+      {
+        "cif": "34115560",
+        "company": "STEIN IT SRL",
+        "method": "none",
+        "seconds": 300,
+        "requests": 0,
+        "flags": [
+          "hard_timeout"
+        ]
+      },
+      {
+        "cif": "15758977",
+        "company": "FIRST CLASS SRL",
+        "method": "none",
+        "seconds": 300,
+        "requests": 0,
+        "flags": [
+          "hard_timeout"
+        ]
+      },
+      {
+        "cif": "36464044",
+        "company": "BASEIT SOLUTIONS SRL",
+        "method": "none",
+        "seconds": 300,
+        "requests": 0,
+        "flags": [
+          "hard_timeout"
+        ]
+      },
+      {
+        "cif": "33399022",
+        "company": "FIRST BUILDING SRL",
+        "method": "none",
+        "seconds": 300,
+        "requests": 0,
+        "flags": [
+          "hard_timeout"
+        ]
+      },
+      {
+        "cif": "21672136",
+        "company": "LB IMOBILIARE SI CREDITE S.R.L.",
+        "method": "none",
+        "seconds": 300,
+        "requests": 0,
+        "flags": [
+          "hard_timeout"
+        ]
+      },
+      {
+        "cif": "30499400",
+        "company": "NOZON SERVICE S.R.L.",
+        "method": "none",
+        "seconds": 300,
+        "requests": 0,
+        "flags": [
+          "hard_timeout"
+        ]
+      },
+      {
+        "cif": "26030226",
+        "company": "FIRST GLOBAL INVEST SRL",
+        "method": "none",
+        "seconds": 300,
+        "requests": 0,
+        "flags": [
+          "hard_timeout"
+        ]
+      }
+    ],
+    "flags": {
+      "recipe_drift": 47,
+      "hard_timeout": 32,
+      "recipe_learned": 17,
+      "truncated": 15,
+      "checks_capped": 3
+    },
+    "with_jobs": 635
+  },
+  "rejections": {
+    "raw_jobs": 2780,
+    "rejected": 406,
+    "reject_rate": 0.146,
+    "by_reason": {
+      "LOW_CONFIDENCE": 143,
+      "NONJOB_TITLE": 85,
+      "FOREIGN_TITLE": 61,
+      "FOREIGN_URL": 57,
+      "JUNK_TITLE": 55,
+      "NONJOB_URL": 5
+    },
+    "worst_firms": [
+      {
+        "cif": "17562631",
+        "rejected": 35,
+        "reasons": {
+          "JUNK_TITLE": 32,
+          "FOREIGN_TITLE": 2,
+          "FOREIGN_URL": 1
+        }
+      },
+      {
+        "cif": "01582225",
+        "rejected": 30,
+        "reasons": {
+          "JUNK_TITLE": 22,
+          "FOREIGN_TITLE": 8
+        }
+      },
+      {
+        "cif": "33868358",
+        "rejected": 29,
+        "reasons": {
+          "FOREIGN_TITLE": 29
+        }
+      },
+      {
+        "cif": "46108370",
+        "rejected": 26,
+        "reasons": {
+          "FOREIGN_TITLE": 9,
+          "NONJOB_TITLE": 17
+        }
+      },
+      {
+        "cif": "06810960",
+        "rejected": 16,
+        "reasons": {
+          "NONJOB_TITLE": 4,
+          "LOW_CONFIDENCE": 12
+        }
+      },
+      {
+        "cif": "36755540",
+        "rejected": 15,
+        "reasons": {
+          "FOREIGN_URL": 15
+        }
+      },
+      {
+        "cif": "19522633",
+        "rejected": 13,
+        "reasons": {
+          "NONJOB_TITLE": 13
+        }
+      },
+      {
+        "cif": "17549799",
+        "rejected": 13,
+        "reasons": {
+          "NONJOB_TITLE": 13
+        }
+      },
+      {
+        "cif": "26431414",
+        "rejected": 13,
+        "reasons": {
+          "LOW_CONFIDENCE": 13
+        }
+      },
+      {
+        "cif": "14745456",
+        "rejected": 12,
+        "reasons": {
+          "NONJOB_TITLE": 12
+        }
+      },
+      {
+        "cif": "45121215",
+        "rejected": 9,
+        "reasons": {
+          "FOREIGN_TITLE": 2,
+          "FOREIGN_URL": 7
+        }
+      },
+      {
+        "cif": "45026205",
+        "rejected": 9,
+        "reasons": {
+          "FOREIGN_URL": 9
+        }
+      },
+      {
+        "cif": "12177830",
+        "rejected": 7,
+        "reasons": {
+          "NONJOB_TITLE": 3,
+          "LOW_CONFIDENCE": 4
+        }
+      },
+      {
+        "cif": "35182126",
+        "rejected": 7,
+        "reasons": {
+          "NONJOB_TITLE": 3,
+          "LOW_CONFIDENCE": 4
+        }
+      },
+      {
+        "cif": "10068801",
+        "rejected": 7,
+        "reasons": {
+          "NONJOB_TITLE": 7
+        }
+      }
+    ]
+  },
+  "hosts_worst": [
+    {
+      "host": "mediere.anofm.ro",
+      "requests": 24,
+      "errors": 0,
+      "seconds": 37.55
+    },
+    {
+      "host": "mareea.ro",
+      "requests": 5,
+      "errors": 0,
+      "seconds": 2.417
+    },
+    {
+      "host": "clinicanaos.ro",
+      "requests": 4,
+      "errors": 0,
+      "seconds": 4.631
+    },
+    {
+      "host": "anatol.ro",
+      "requests": 5,
+      "errors": 0,
+      "seconds": 1.218
+    },
+    {
+      "host": "oftavision.ro",
+      "requests": 4,
+      "errors": 0,
+      "seconds": 5.805
+    },
+    {
+      "host": "dermalife.ro",
+      "requests": 3,
+      "errors": 0,
+      "seconds": 3.462
+    },
+    {
+      "host": "goldclinic.ro",
+      "requests": 5,
+      "errors": 0,
+      "seconds": 7.179
+    },
+    {
+      "host": "painless.ro",
+      "requests": 4,
+      "errors": 0,
+      "seconds": 6.011
+    },
+    {
+      "host": "medimpex.ro",
+      "requests": 3,
+      "errors": 0,
+      "seconds": 2.544
+    },
+    {
+      "host": "argeda.ro",
+      "requests": 3,
+      "errors": 0,
+      "seconds": 3.297
+    },
+    {
+      "host": "oftalmoconsult.ro",
+      "requests": 4,
+      "errors": 0,
+      "seconds": 5.888
+    },
+    {
+      "host": "asmsmartclinic.ro",
+      "requests": 3,
+      "errors": 0,
+      "seconds": 6.546
+    },
+    {
+      "host": "darlife.ro",
+      "requests": 4,
+      "errors": 0,
+      "seconds": 6.439
+    },
+    {
+      "host": "grosuaesthetics.com",
+      "requests": 3,
+      "errors": 0,
+      "seconds": 0.544
+    },
+    {
+      "host": "medicinamunciineamt.ro",
+      "requests": 3,
+      "errors": 0,
+      "seconds": 1.382
+    }
+  ]
+}
